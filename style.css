@@ -1,0 +1,77 @@
+/* Background */
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0f12;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background: #1a1d22;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 132, 255, 0.4),
+                0 0 40px rgba(0, 132, 255, 0.2);
+    text-align: center;
+    width: 420px;
+    border: 1px solid rgba(0, 132, 255, 0.3);
+}
+
+/* Title */
+.container h1:first-child {
+    color: #e6e6e6;
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+/* Input + button layout */
+.inputBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Input field */
+#cName {
+    width: 230px;
+    padding: 12px 15px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #111317;
+    color: #dcdcdc;
+    outline: none;
+    margin-right: 10px;
+}
+
+/* Search button */
+#btn {
+    padding: 12px 20px;
+    background: #3d83ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+#btn:hover {
+    background: #1f6bff;
+}
+
+/* Temperature result */
+#temp {
+    color: white;
+    font-size: 42px;
+    margin-top: 30px;
+}
+
+/* Weather icon */
+#weatherIcon {
+    margin-top: 10px;
+    width: 120px;
+}
